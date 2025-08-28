@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "WebApiSD_UTN_FRCU.Controllers.ProductoController",
+    "Method": "GetAll",
+    "RelativePath": "Producto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApiSD_UTN_FRCU.Controllers.ProductoController",
+    "Method": "Create",
+    "RelativePath": "Producto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "producto",
+        "Type": "WebApiSD_UTN_FRCU.Models.Producto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApiSD_UTN_FRCU.Controllers.ProductoController",
+    "Method": "GetById",
+    "RelativePath": "Producto/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApiSD_UTN_FRCU.Controllers.ProductoController",
+    "Method": "Update",
+    "RelativePath": "Producto/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "producto",
+        "Type": "WebApiSD_UTN_FRCU.Models.Producto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApiSD_UTN_FRCU.Controllers.ProductoController",
+    "Method": "Delete",
+    "RelativePath": "Producto/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
